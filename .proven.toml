@@ -5,7 +5,7 @@ schema = "proven/manifest/v1"
 
 # ---------------------------------------------------------------- languages
 [languages.ignore.idris2]
-reason = "src/abi/*.idr are the Idris2 ABI definitions (no .ipkg, no test target); the umbrella cannot provision idris2 in release 0.1"
+reason = "src/abi/Abi/*.idr are the Idris2 ABI definitions (package file src/abi/abi.ipkg, no test target); the umbrella cannot provision idris2 in release 0.1"
 
 [languages.ignore.javascript]
 reason = "browser/*.js and the generated browser/rescript/**/*.mjs are the WebExtension front end: no package.json, no test runner configured (Justfile: 'Browser extension tests not yet configured')"
